@@ -6,10 +6,9 @@ target/
 coverage/
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 *.env
 
 *.tsbuildinfo
+config.bat
